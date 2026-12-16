@@ -23,3 +23,6 @@ Repo público: agrasarrubianes/bajoradar. Vídeos en videos/AAAA-MM-DD/{video.mp
 
 ## Reglas
 Calidad antes que cantidad; si no hay tiempo para un vídeo bueno, no subir uno malo y avisar. Nunca inventar datos. Ritmo visual alto, sin diapositivas estáticas.
+
+## Libertad creativa (decisión del dueño, 16-12-2026)
+El dueño deja el canal en manos de Claude: puede cambiar de temática, formato y duración (incluso 20 min o Shorts) según lo que digan las estadísticas. Condiciones que no cambian: datos verificados, no presentar rumores como hechos, no atacar a personas privadas, calidad por encima de cantidad, y declarar siempre el contenido con voz sintética. Para vídeos largos, renderizar por tramos en paralelo y calcular el tiempo antes de empezar para llegar a las 20:00.
