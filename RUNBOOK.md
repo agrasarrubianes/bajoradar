@@ -1,0 +1,19 @@
+# Bajo Radar — manual diario (para la sesión programada)
+
+Canal: @bajoradar_es (Metricool blogId 8978812, zona Europe/Madrid). Español, geopolítica, regímenes cerrados, misterios, "historia que el relato oficial ignora".
+Repo público: agrasarrubianes/bajoradar. Vídeos en videos/AAAA-MM-DD/{video.mp4,thumb.png,Titulo_y_descripcion.txt}.
+
+## Pasos
+1. Clonar el repo. Mirar videos/ y los vídeos ya publicados (getAnalyticsDataByMetrics, red youtube) para NO repetir tema y ver qué funciona.
+2. Elegir tema nuevo con WebSearch (investigar de verdad; mínimo 3 fuentes serias; separar documentado / testimonio / exagerado). Evitar acusaciones sobre personas privadas, contenido sin verificar presentado como hecho, o temas dañinos.
+3. Escribir guion en español (3-6 min), gancho en los primeros 10 s, final con "Mañana a las ocho, otra".
+4. Preparar entorno: pip install kokoro-onnx cairocffi shapely soundfile scipy opencv-python-headless pillow numpy; descargar de github.com/thewh1teagle/kokoro-onnx (release model-files-v1.0) kokoro-v1.0.int8.onnx y voices-v1.0.bin; descargar countries.geojson (datasets/geo-countries en GitHub) a geo/.
+5. Adaptar pipeline/: script2.py (guion) -> narrate2.py (voz em_alex, timeline2.json) -> scenes2.py (escenas; reescribir para el tema, reutilizando engine.py: mapas, radar, sellos, contadores, tarjetas) -> mirar stills con `render2.py still` ANTES del render -> audio2.py -> subs2.py (subtítulos ES quemados + SRT) -> `render2.py chunk` en 2 mitades en paralelo -> concat y mezcla con ffmpeg (crf 24, maxrate 6M) -> verificar fotogramas y duración.
+6. Miniatura 1280x720 con texto grande y sello (ver Miniatura en videos/2026-12-16/thumb.png), sin exagerar el contenido real.
+7. Título (gancho honesto, <70 car.), descripción con capítulos y fuentes, aviso "Contenido con voz sintética (IA)".
+8. git add + commit + push del vídeo a videos/FECHA/ (el repo es público; la URL raw se la come Metricool).
+9. createScheduledPost (Metricool): blogId 8978812, provider youtube, media = URL raw.githubusercontent.com del mp4, videoThumbnailUrl = URL raw de la miniatura, madeForKids false, isAiGeneratedContent true, privacy public, publicationDate de hoy 20:00 Europe/Madrid (si ya pasó, +15 min).
+10. Guardar en el repo el código nuevo (escenas) para reutilizar. Informar al usuario con SendUserMessage: tema, enlace, qué mejorar.
+
+## Reglas
+Calidad antes que cantidad; si no hay tiempo para un vídeo bueno, no subir uno malo y avisar. Nunca inventar datos. Ritmo visual alto, sin diapositivas estáticas.
