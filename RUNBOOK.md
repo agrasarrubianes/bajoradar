@@ -3,6 +3,12 @@
 Canal: @bajoradar_es (Metricool blogId 8978812, zona Europe/Madrid). Español, geopolítica, regímenes cerrados, misterios, "historia que el relato oficial ignora".
 Repo público: agrasarrubianes/bajoradar. Vídeos en videos/AAAA-MM-DD/{video.mp4,thumb.png,Titulo_y_descripcion.txt}.
 
+## Bucle de mejora (obligatorio, antes de elegir tema)
+- Cada día, con getAnalyticsAvailableMetrics (network youtube, connector videos / all videos) y getAnalyticsDataByMetrics, sacar de cada vídeo: vistas, retención/duración media vista, CTR de miniatura si existe, likes, comentarios, suscriptores ganados y fuente de tráfico.
+- Comparar con los anteriores: qué temas, ganchos, duraciones, miniaturas y títulos rindieron mejor y peor. Replicar lo que funciona; cambiar lo que no (gancho, ritmo, título, miniatura, duración).
+- Apuntar conclusiones y métricas en LECCIONES.md (con fecha) y leerlo siempre antes de empezar. Los datos de un vídeo de pocas horas son poco fiables: no sacar conclusiones fuertes con menos de ~48 h y pocas vistas; decir la incertidumbre.
+- Cada vídeo debe superar al anterior en calidad: mejor gancho, más ritmo visual, más variedad, mejor sonido.
+
 ## Pasos
 1. Clonar el repo. Mirar videos/ y los vídeos ya publicados (getAnalyticsDataByMetrics, red youtube) para NO repetir tema y ver qué funciona.
 2. Elegir tema nuevo con WebSearch (investigar de verdad; mínimo 3 fuentes serias; separar documentado / testimonio / exagerado). Evitar acusaciones sobre personas privadas, contenido sin verificar presentado como hecho, o temas dañinos.
