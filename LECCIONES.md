@@ -11,3 +11,6 @@
 - Técnica: no poner nada importante en la franja inferior (y > 880 de 1080): ahí van los subtítulos quemados y se pisan. Los polígonos de Bir Tawil/Halaib del vídeo son esquemas aproximados (se rotulan "ESQUEMA · NO A ESCALA"); si hay tiempo, sustituirlos por coordenadas reales.
 - Técnica: engine.T falla con tamaño de fuente 0 (OSError ppem); ya hay guarda en engine.py. Kokoro tarda ~6 min en narrar 4 min de guion en 2 CPU: lanzar con nohup y no usar pkill -f con el nombre del script en el mismo comando (mata la propia shell).
 - Metricool: el campo videoThumbnailUrl solo se muestra si el canal está verificado; el vídeo mp4 se sube desde la URL raw de GitHub (el repo debe ser público).
+
+## 17-12-2026 (tarde): dirección del dueño
+- Pide más Shorts, más duración si conviene y copiar fórmulas que funcionan. Estrategia anotada en RUNBOOK.md (sección "Estrategia de crecimiento y monetización"). Primer día del vídeo 16-12: 2 vistas; hay que atacar la distribución con Shorts diarios.
