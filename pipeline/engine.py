@@ -43,6 +43,7 @@ def put(c, s, x, y, al=1.0, sc=1.0, anc="cc", rot=0.0):
     c.set_source_surface(surf, ax, ay); c.paint_with_alpha(al); c.restore()
 
 def T(c, text, x, y, size, w=800, col=WHITE, al=1.0, sc=1.0, anc="cc", rot=0.0):
+    if int(size) < 4 or al <= 0.003: return
     put(c, sp(text, size, w, col), x, y, al, sc, anc, rot)
 
 def TL(c, lines, x, y, size, w=800, col=WHITE, al=1.0, lh=1.22, anc="cc"):

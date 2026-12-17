@@ -2,3 +2,12 @@
 
 - Canal antes del 16-12-2026 (vídeos de jun 2026): vistas 15–638. El mejor fue sobre CIA/Fidel (638 intentos), luego Corea del Norte (352) y Putin 1999 (170). Temas sobre Taiwan, Xi y China 5000 años rindieron peor (19–56).
 - 16-12-2026: primer vídeo con la tubería v2 (Corea del Norte, serie y pena de muerte), programado 20:45. Pendiente medir.
+
+## 17-12-2026 (revisión diaria)
+- Metricool (getAnalyticsDataByMetrics, youtube): el canal tiene 5 suscriptores, 0 suscriptores ganados/perdidos en el último mes, ~1–2 vistas/día (YTEV02) y 0 vistas el 17-12. Las métricas por vídeo (YTVP/YTVV: vistas, retención, likes, comentarios) devuelven null o filas vacías, incluso para los vídeos de junio: no hay señal por vídeo disponible vía Metricool. El vídeo de Corea del Norte (16-12, publicado 20:45) lleva <24 h: sin datos. No se puede concluir qué temas/ganchos funcionan; no sacar conclusiones fuertes.
+- Sin datos propios, la hipótesis de trabajo sigue siendo la de junio (vistas 15–638): lo mejor fue una historia de "hombre/misterio con gancho concreto" (CIA/Fidel 638); lo peor, temas abstractos (Taiwan, Xi, China 5000 años 19–56). Gancho = cifra o paradoja concreta en los primeros 10 s.
+- Pendiente de comprobar (cuando haya >48 h y vistas): CTR de la miniatura y retención de Corea del Norte frente a Bir Tawil (tema nuevo: geografía/paradoja con mapas animados).
+- Tema del 17-12: Bir Tawil (Egipto–Sudán), 4:00, 1080p30. Mejoras técnicas vs el vídeo del 16-12: cámara de mapa en movimiento en casi todas las escenas (zoom Egipto-Sudán → Bir Tawil, pantalla dividida 1899/1902, barras y contadores animados, línea de tiempo con flechas), nuevo módulo geo3.py (África NE) y escenas3.py reutilizable.
+- Técnica: no poner nada importante en la franja inferior (y > 880 de 1080): ahí van los subtítulos quemados y se pisan. Los polígonos de Bir Tawil/Halaib del vídeo son esquemas aproximados (se rotulan "ESQUEMA · NO A ESCALA"); si hay tiempo, sustituirlos por coordenadas reales.
+- Técnica: engine.T falla con tamaño de fuente 0 (OSError ppem); ya hay guarda en engine.py. Kokoro tarda ~6 min en narrar 4 min de guion en 2 CPU: lanzar con nohup y no usar pkill -f con el nombre del script en el mismo comando (mata la propia shell).
+- Metricool: el campo videoThumbnailUrl solo se muestra si el canal está verificado; el vídeo mp4 se sube desde la URL raw de GitHub (el repo debe ser público).

@@ -26,3 +26,6 @@ Calidad antes que cantidad; si no hay tiempo para un vídeo bueno, no subir uno 
 
 ## Libertad creativa (decisión del dueño, 16-12-2026)
 El dueño deja el canal en manos de Claude: puede cambiar de temática, formato y duración (incluso 20 min o Shorts) según lo que digan las estadísticas. Condiciones que no cambian: datos verificados, no presentar rumores como hechos, no atacar a personas privadas, calidad por encima de cantidad, y declarar siempre el contenido con voz sintética. Para vídeos largos, renderizar por tramos en paralelo y calcular el tiempo antes de empezar para llegar a las 20:00.
+
+## Pipeline v3 (17-12-2026)
+Archivos *3.py en pipeline/ (script3, narrate3, audio3, subs3, render3, scenes3, geo3, thumb3). Para un tema nuevo: copiar a una carpeta de trabajo, reescribir script3.py + scenes3.py (y geo3.py si el mapa es otra región), narrate3 (nohup, ~6 min), `render3.py still` en contact sheet para revisar, audio3, subs3 (write_ass para cada mitad), render3 chunk en 2 mitades, concat + mezcla (crf 24). Mantener la franja inferior (y>880) libre para subtítulos. Hora de reloj del contenedor: `date`.
