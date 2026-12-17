@@ -47,8 +47,8 @@ drone *= np.clip(t / 3, 0, 1) * np.clip((TOTAL + 0.5 - t) / 3, 0, 1)
 drone *= 0.22
 sf.write("audio/sfx3.wav", np.stack([sfx, sfx], 1).astype(np.float32), SR)
 sf.write("audio/drone3.wav", np.stack([drone, drone], 1).astype(np.float32), SR)
-fc = ("[0:a]aresample=44100,highpass=f=75,equalizer=f=3200:t=q:w=1.2:g=2.5,equalizer=f=220:t=q:w=1:g=1.5,"
-      "acompressor=threshold=0.08:ratio=3.5:attack=8:release=140:makeup=3,aecho=0.8:0.25:38:0.12,apad[nv];"
+fc = ("[0:a]aresample=44100,highpass=f=70,equalizer=f=170:t=q:w=1:g=2.5,equalizer=f=2800:t=q:w=1.5:g=1.2,equalizer=f=6500:t=q:w=1.2:g=-3,lowpass=f=9500,"
+      "acompressor=threshold=0.1:ratio=2.2:attack=15:release=200:makeup=2,apad[nv];"
       "[nv]asplit=2[nk][nm];[1:a]volume=0.6[dr];[dr][nk]sidechaincompress=threshold=0.02:ratio=9:attack=30:release=500[dd];"
       "[2:a]volume=0.75[sx];[nm][dd][sx]amix=inputs=3:duration=first:normalize=0:weights='1 1 1',loudnorm=I=-15:TP=-1.5:LRA=9[o]")
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "audio/narration3.wav", "-i", "audio/drone3.wav", "-i", "audio/sfx3.wav",

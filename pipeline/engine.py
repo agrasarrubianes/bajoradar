@@ -3,7 +3,7 @@ import numpy as np, cv2
 import cairocffi as cairo
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS = 1920, 1080, 30
+W, H, FPS = int(os.environ.get('BR_W', 1920)), int(os.environ.get('BR_H', 1080)), 30
 FP = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
 BG = (0.043, 0.059, 0.078); RED = (0.93, 0.25, 0.30); WHITE = (0.96, 0.965, 0.975)
 GRAY = (0.62, 0.67, 0.72); DIM = (0.115, 0.145, 0.185); TEAL = (0.18, 0.80, 0.72); AMBER = (1.0, 0.74, 0.12)
