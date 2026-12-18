@@ -14,3 +14,9 @@
 
 ## 17-12-2026 (tarde): dirección del dueño
 - Pide más Shorts, más duración si conviene y copiar fórmulas que funcionan. Estrategia anotada en RUNBOOK.md (sección "Estrategia de crecimiento y monetización"). Primer día del vídeo 16-12: 2 vistas; hay que atacar la distribución con Shorts diarios.
+
+## 18-12-2026 (revisión diaria)
+- Metricool: 6 suscriptores (+1 desde el 16-12), ~1 vista/día; YTVP/YTVV siguen devolviendo null para vídeos (Corea del Norte 16-12: sin métricas por vídeo); sin tráfico por fuente. Bir Tawil (17-12 20:00) y su Short (21:30) figuran PUBLISHED; <24 h, sin datos. Sin señal para decidir tema/formato: se mantiene la hipótesis "paradoja concreta + gancho con cifra".
+- WebSearch de tendencias en español devolvió poco útil (listados genéricos); aplicado: gancho en 1 s con cifra/paradoja ("menos de 1 hectárea, cambia de país 2 veces al año"), Short vertical con banderas y mapa en movimiento.
+- Tema 18-12: isla de los Faisanes (Bidasoa). Fuentes: Público 01-08-2022, Vozpópuli 30-01-2026, idealista 07-05-2025. Wikipedia no accesible por WebFetch (pide permiso). Datos contradictorios entre medios (350 vs ~370 años): no se da cifra. Vídeo 3:26 (no 8-12 min: no hay material verificado para más; no rellenar). Short 35 s.
+- Técnica: pipeline v4 (script4/narrate4/scenes4/geo4/render4/audio4/subs4/thumb4 y short/*_s4). Narrar 3:26 con Kokoro tardó ~2 min con 2 CPU; render en 2 mitades ~8 min; mux con crf 24 ~2 min (lanzar con nohup: los comandos largos en foreground se cortan a 2 min). Glifos como ⇄ no existen en Montserrat: evitarlos.
