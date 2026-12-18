@@ -61,3 +61,7 @@ El dueño escuchó las muestras y eligió la nº 3 ("es perfecta"): Piper es_ES-
 - Cada día, antes de elegir tema, revisar con WebSearch qué funciona ahora en YouTube EE. UU. (suelen ir por delante) y en español; analizar fórmulas (gancho 1-3 s, estructura, ritmo, títulos, miniaturas, duración) y adaptarlas al español con tema y fuentes propios. Nunca copiar contenido ni estructura frase a frase. Apuntar hallazgos en LECCIONES.md.
 - Ampliar temática a misterios sin resolver y fenómenos paranormales además de geopolítica/historia; quedarse con lo que más rinda. Rigor: separar hechos documentados / testimonios / especulación; sin rumores como hechos; sin acusar a particulares ni explotar casos recientes de víctimas; sin desinformación dañina.
 - Meta: monetización cuanto antes (ver umbrales en "Estrategia de crecimiento y monetización").
+
+## Shorts: 2-3 al día (decisión del dueño, 18-12-2026; desde el 19-12)
+- 2-3 Shorts diarios (18:00, 21:30 y opcional 13:00 del día siguiente), distintos entre sí; al menos uno teaser del largo con pregunta abierta; los publicados después de las 20:00 llevan firstCommentText con el enlace al largo. Revisar getScheduledPosts antes para no duplicar franjas. Si no hay calidad, menos Shorts y explicarlo.
+- Riesgo a vigilar: contenido repetitivo/plantilla puede considerarse "inauténtico" para monetizar: variar gancho, ángulo y diseño.
