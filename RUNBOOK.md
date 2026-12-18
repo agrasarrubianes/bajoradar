@@ -49,3 +49,10 @@ Vertical 1080x1920 con BR_W=1080 BR_H=1920 (engine.py lee esas variables). Scrip
 - El paquete sherpa-onnx de pip NO fonemiza estos modelos (sin frontend espeak): usar pipeline/piper_run.py (clase Piper: espeak vía espeakng_loader + onnxruntime). Frases sueltas, pausas de 0,35 s entre frases; salida 22050 Hz.
 - El 18-12 se enviaron al dueño 5 muestras de la misma frase (Kokoro actual + 4 Piper) para que elija. Hasta que elija, seguir con Kokoro em_santa. Claude no puede oír el audio: la elección es del dueño.
 - Pendiente tras la elección: adaptar narrate4.py para usar Piper (misma salida: audio/narration4.wav + timeline4.json).
+
+## VOZ ELEGIDA (18-12-2026): Piper es_ES-davefx-medium
+El dueño escuchó las muestras y eligió la nº 3 ("es perfecta"): Piper es_ES-davefx-medium. A PARTIR DE AHORA se usa esta voz, no Kokoro.
+- Modelo: curl -L https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_ES-davefx-medium.tar.bz2 | tar xj (carpeta vits-piper-es_ES-davefx-medium/ con es_ES-davefx-medium.onnx y .onnx.json en el directorio de trabajo).
+- pip: onnxruntime phonemizer espeakng-loader kokoro-onnx (aporta espeakng-loader) soundfile scipy.
+- Largo: `python3 narrate4p.py script4 4` (cambiar script4 por el módulo del guion; genera audio/narration4.wav y timeline4.json; pausas 0,38/0,65/0,75 s). Short: `python3 narrate4p.py script_s4 s 0.1 0.6` (genera narration_s4.wav y timeline_s4.json). Resto del pipeline igual.
+- Con esta voz las escenas duran ~10 % menos que con Kokoro: revisar tiempos fijos de las escenas tras narrar.
