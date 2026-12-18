@@ -43,3 +43,9 @@ Objetivo del dueño: que el canal monetice y gane lo máximo posible; 2 vistas e
 Usar Kokoro FP32 (github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0, archivo kokoro-v1.0.onnx, ~325 MB; guardarlo como models/kokoro-fp32.onnx) con la voz em_santa (elegida por el dueño entre em_alex, em_santa y ef_dora). narrate3.py ya trocea por comas, varía la velocidad ±5 % y mete pausas irregulares; audio3.py quitó el eco metálico y suaviza agudos. El dueño sigue encontrándola artificial: es el techo de un TTS offline gratuito. HuggingFace está bloqueado desde el sandbox (no hay Piper/XTTS). Mejora real = TTS en la nube (p. ej. ElevenLabs/OpenAI TTS) con clave del dueño: proponérselo.
 ## Shorts (pipeline/short/)
 Vertical 1080x1920 con BR_W=1080 BR_H=1920 (engine.py lee esas variables). Scripts script_s/narrate_s/scenes_s/render_s/subs_s/audio_s: contenido importante por encima de y=1250 (subtítulos y UI de Shorts abajo). Programar con youtubeData.type="short".
+
+## Voz: pruebas de TTS sin conexión (18-12-2026)
+- Kokoro es-ES es el techo de calidad anterior. Alternativa descubierta: voces Piper (VITS) descargables desde GitHub releases de k2-fsa/sherpa-onnx (tag tts-models): vits-piper-es_MX-claude-high, es_ES-davefx-medium, es_ES-sharvard-medium (2 voces, sid 0/1), es_ES-carlfm-x_low. HuggingFace sigue bloqueado; GitHub no.
+- El paquete sherpa-onnx de pip NO fonemiza estos modelos (sin frontend espeak): usar pipeline/piper_run.py (clase Piper: espeak vía espeakng_loader + onnxruntime). Frases sueltas, pausas de 0,35 s entre frases; salida 22050 Hz.
+- El 18-12 se enviaron al dueño 5 muestras de la misma frase (Kokoro actual + 4 Piper) para que elija. Hasta que elija, seguir con Kokoro em_santa. Claude no puede oír el audio: la elección es del dueño.
+- Pendiente tras la elección: adaptar narrate4.py para usar Piper (misma salida: audio/narration4.wav + timeline4.json).
