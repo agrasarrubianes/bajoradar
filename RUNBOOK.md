@@ -56,3 +56,8 @@ El dueño escuchó las muestras y eligió la nº 3 ("es perfecta"): Piper es_ES-
 - pip: onnxruntime phonemizer espeakng-loader kokoro-onnx (aporta espeakng-loader) soundfile scipy.
 - Largo: `python3 narrate4p.py script4 4` (cambiar script4 por el módulo del guion; genera audio/narration4.wav y timeline4.json; pausas 0,38/0,65/0,75 s). Short: `python3 narrate4p.py script_s4 s 0.1 0.6` (genera narration_s4.wav y timeline_s4.json). Resto del pipeline igual.
 - Con esta voz las escenas duran ~10 % menos que con Kokoro: revisar tiempos fijos de las escenas tras narrar.
+
+## Dirección del dueño (18-12-2026): mercado de EE. UU. y nuevas temáticas
+- Cada día, antes de elegir tema, revisar con WebSearch qué funciona ahora en YouTube EE. UU. (suelen ir por delante) y en español; analizar fórmulas (gancho 1-3 s, estructura, ritmo, títulos, miniaturas, duración) y adaptarlas al español con tema y fuentes propios. Nunca copiar contenido ni estructura frase a frase. Apuntar hallazgos en LECCIONES.md.
+- Ampliar temática a misterios sin resolver y fenómenos paranormales además de geopolítica/historia; quedarse con lo que más rinda. Rigor: separar hechos documentados / testimonios / especulación; sin rumores como hechos; sin acusar a particulares ni explotar casos recientes de víctimas; sin desinformación dañina.
+- Meta: monetización cuanto antes (ver umbrales en "Estrategia de crecimiento y monetización").
