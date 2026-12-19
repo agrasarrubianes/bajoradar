@@ -69,3 +69,12 @@ El dueño escuchó las muestras y eligió la nº 3 ("es perfecta"): Piper es_ES-
 ## Datos de YouTube por vídeo: conector Windsor.ai (18-12-2026)
 - Si existen las herramientas mcp__Windsor_ai_for_Social_Media__* (conector "Windsor.ai for Social Media", cuenta YouTube id 224574), usarlas cada día antes de elegir tema: get_data con connector="youtube" y campos de la tabla "Data - Video" (video_title, published_at, video_length, video_view_count, video_like_count, video_comment_count, videourl) para el total acumulado por vídeo, y de la tabla "Video" (views, average_view_percentage, average_view_duration, estimated_minutes_watched, subscribers_gained, creator_content_type) y "Traffic Source" (traffic_source) con date_from/date_to para retención y fuentes (llegan con 1-3 días de retraso). Llamar antes a get_fields si hace falta; solo lectura: NO usar las acciones de escritura (publicar, editar vídeos, borrar comentarios) salvo orden expresa del dueño.
 - Si esas herramientas no están (la rutina programada necesita tenerlo añadido como conector), usar Metricool y avisar al dueño de que falta.
+
+## Miniaturas (feedback del dueño 19-12: la del largo de la isla era floja; las de junio eran mucho mejores)
+Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507.478 vídeos; vidIQ tips 2026) y aplicadas en pipeline/thumb5.py:
+- UN solo sujeto grande y recortado de cerca, fondo oscuro con resplandor de color detrás para separarlo; 4-6 palabras en total (el rango con más éxitos en Eden: 4-6), en mayúsculas, sans-serif extra-negrita con contorno negro grueso; una insignia amarilla de una frase corta.
+- Caras humanas aparecen en 75-80 % de las mejores (vidIQ); no tenemos fotos libres: usar sujeto ilustrado muy claro. NO descargar fotos de personajes públicos.
+- Colores: amarillo, naranja, verde azulado; evitar rojo/blanco/negro de la interfaz de YouTube como colores dominantes. Nada importante abajo a la derecha (duración).
+- Comprobar SIEMPRE la versión a 320x180 (móvil) antes de subir (thumb5.py genera thumb5_movil.png). No mucho texto ni ilustraciones recargadas.
+- YouTube Studio permite probar hasta 3 miniaturas por vídeo (manual del dueño).
+- Cambiar la miniatura de un vídeo ya publicado solo con el visto bueno del dueño (acción de escritura de Windsor youtube_update_video_thumbnail).
