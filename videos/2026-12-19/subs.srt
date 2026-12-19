@@ -1,0 +1,333 @@
+1
+00:00:00,900 --> 00:00:03,738
+Setenta y dos segundos.
+Eso fue todo lo que duró.
+
+2
+00:00:04,148 --> 00:00:07,558
+Una señal de radio, captada en
+Ohio en mil novecientos setenta y
+
+3
+00:00:07,588 --> 00:00:09,493
+siete, que no ha vuelto a repetirse.
+
+4
+00:00:09,903 --> 00:00:12,489
+Un astrónomo escribió una
+sola palabra a su lado.
+
+5
+00:00:12,519 --> 00:00:13,983
+¿Qué captó aquel telescopio?
+
+6
+00:00:14,763 --> 00:00:18,059
+El quince de agosto de mil
+novecientos setenta y siete,
+
+7
+00:00:18,089 --> 00:00:21,808
+el radiotelescopio Big Ear, de
+la Universidad Estatal de Ohio,
+
+8
+00:00:21,838 --> 00:00:23,441
+estaba escaneando el cielo.
+
+9
+00:00:23,851 --> 00:00:27,065
+Lo habían construido en mil
+novecientos sesenta y tres,
+
+10
+00:00:27,095 --> 00:00:29,602
+y tenía el tamaño de
+tres campos de fútbol.
+
+11
+00:00:30,012 --> 00:00:33,640
+Formaba parte de la búsqueda de
+señales de origen inteligente.
+
+12
+00:00:34,420 --> 00:00:36,420
+Los datos salían en una impresora,
+
+13
+00:00:36,450 --> 00:00:38,151
+en filas de números y letras.
+
+14
+00:00:38,561 --> 00:00:42,666
+Cada carácter indicaba la intensidad
+de la señal durante unos doce
+
+15
+00:00:42,696 --> 00:00:45,799
+segundos. Un uno, casi
+nada. Una letra, mucho más.
+
+16
+00:00:46,209 --> 00:00:50,448
+Pocos días después, el astrónomo
+Jerry Ehman revisó el papel,
+
+17
+00:00:50,478 --> 00:00:53,598
+y vio una secuencia:
+seis, E, Q, U, J, cinco.
+
+18
+00:00:54,008 --> 00:00:58,018
+La rodeó con un círculo rojo,
+y escribió al margen: Wow.
+
+19
+00:00:58,798 --> 00:01:01,021
+La señal duró setenta y dos segundos.
+
+20
+00:01:01,051 --> 00:01:03,213
+Empezó débil, subió hasta un máximo,
+
+21
+00:01:03,243 --> 00:01:04,248
+y volvió a bajar.
+
+22
+00:01:04,658 --> 00:01:08,152
+Su frecuencia era de mil
+cuatrocientos veinte megahercios,
+
+23
+00:01:08,182 --> 00:01:10,583
+casi exactamente la línea del hidrógeno,
+
+24
+00:01:10,613 --> 00:01:12,952
+el elemento más abundante del universo.
+
+25
+00:01:13,362 --> 00:01:15,786
+Desde mil novecientos cincuenta y nueve,
+
+26
+00:01:15,816 --> 00:01:19,773
+algunos científicos habían propuesto
+esa frecuencia como un lugar
+
+27
+00:01:19,803 --> 00:01:21,552
+natural para buscar mensajes.
+
+28
+00:01:21,962 --> 00:01:25,160
+Llegó a ser unas treinta veces
+más intensa que el ruido de fondo.
+
+29
+00:01:25,570 --> 00:01:29,244
+Y apareció en un solo canal, de los
+cincuenta que tenía el telescopio.
+
+30
+00:01:30,024 --> 00:01:32,675
+Venía de la dirección de la
+constelación de Sagitario.
+
+31
+00:01:33,085 --> 00:01:36,945
+El Big Ear no se movía: el cielo
+iba pasando por delante de su haz,
+
+32
+00:01:36,975 --> 00:01:40,718
+y una fuente fija quedaba a la
+vista unos setenta y dos segundos.
+
+33
+00:01:41,128 --> 00:01:45,016
+Ese tiempo es el que cabría esperar
+de una fuente fija en el cielo.
+
+34
+00:01:45,046 --> 00:01:47,414
+Pero eso, por sí solo,
+no revela qué era.
+
+35
+00:01:48,194 --> 00:01:51,049
+Los astrónomos apuntaron
+de nuevo hacia ese punto,
+
+36
+00:01:51,079 --> 00:01:51,914
+una y otra vez.
+
+37
+00:01:52,324 --> 00:01:54,314
+No volvieron a ver nada parecido.
+
+38
+00:01:54,724 --> 00:01:58,479
+Han pasado cuarenta y nueve años,
+y la señal nunca se ha repetido.
+
+39
+00:01:58,889 --> 00:02:02,499
+Y el telescopio que la captó fue
+desmantelado en mil novecientos
+
+40
+00:02:02,529 --> 00:02:03,352
+noventa y ocho.
+
+41
+00:02:04,132 --> 00:02:08,328
+La explicación más comentada de los
+últimos años es la de los cometas.
+
+42
+00:02:08,738 --> 00:02:12,728
+En dos mil diecisiete, un equipo
+dirigido por Antonio Paris publicó
+
+43
+00:02:12,758 --> 00:02:16,747
+que el cometa doscientos sesenta
+y seis P Christensen emitía en esa
+
+44
+00:02:16,777 --> 00:02:20,527
+misma frecuencia, y propuso un
+origen dentro del sistema solar.
+
+45
+00:02:20,937 --> 00:02:24,775
+Otros astrónomos respondieron que el
+estudio daba pocos datos técnicos,
+
+46
+00:02:24,805 --> 00:02:27,989
+y que no explicaba por qué el
+Big Ear no volvió a ver nada.
+
+47
+00:02:28,399 --> 00:02:31,051
+La hipótesis de los
+cometas no está confirmada.
+
+48
+00:02:31,831 --> 00:02:34,081
+Otras ideas apuntan a interferencias:
+
+49
+00:02:34,111 --> 00:02:36,730
+de un satélite, de una
+fuente en la Tierra,
+
+50
+00:02:36,760 --> 00:02:38,825
+o un fallo del propio instrumento.
+
+51
+00:02:39,235 --> 00:02:41,980
+También se han propuesto, y
+tampoco se han confirmado.
+
+52
+00:02:42,390 --> 00:02:44,276
+Ninguna puede demostrarse del todo,
+
+53
+00:02:44,306 --> 00:02:46,574
+porque nadie puede
+repetir la observación.
+
+54
+00:02:47,354 --> 00:02:50,336
+La propuesta más reciente
+es de dos mil veinticuatro.
+
+55
+00:02:50,366 --> 00:02:52,496
+Un equipo del proyecto Wow de Arecibo,
+
+56
+00:02:52,526 --> 00:02:56,133
+dirigido por Abel Méndez, sugirió
+que una nube de hidrógeno pudo
+
+57
+00:02:56,163 --> 00:02:58,691
+ser excitada por la
+llamarada de un magnetar.
+
+58
+00:02:59,101 --> 00:03:02,669
+Según National Geographic, ese
+equipo revisó los datos antiguos,
+
+59
+00:03:02,699 --> 00:03:06,605
+y calcula que la señal fue cuatro
+veces más fuerte de lo que se creía.
+
+60
+00:03:07,015 --> 00:03:09,928
+Ellos mismos la describen
+como una explicación buena,
+
+61
+00:03:09,958 --> 00:03:10,817
+pero no probada.
+
+62
+00:03:11,597 --> 00:03:13,123
+Separemos las cosas.
+
+63
+00:03:13,533 --> 00:03:16,656
+Documentado: la fecha, los
+setenta y dos segundos,
+
+64
+00:03:16,686 --> 00:03:19,052
+la frecuencia, y que nunca se repitió.
+
+65
+00:03:19,462 --> 00:03:21,723
+Hipótesis: cometas, interferencias,
+
+66
+00:03:21,753 --> 00:03:24,471
+una nube de hidrógeno.
+Ninguna confirmada.
+
+67
+00:03:24,881 --> 00:03:28,080
+Especulación: que fuera un
+mensaje de otra civilización.
+
+68
+00:03:28,110 --> 00:03:31,712
+No hay ninguna prueba de eso, ni
+nada que lo descarte del todo.
+
+69
+00:03:32,492 --> 00:03:34,388
+Una señal, setenta y dos segundos,
+
+70
+00:03:34,418 --> 00:03:36,201
+y casi medio siglo de preguntas.
+
+71
+00:03:36,611 --> 00:03:39,956
+Si te gustan los misterios
+con los datos sobre la mesa,
+
+72
+00:03:39,986 --> 00:03:42,165
+suscríbete. Mañana a las ocho, otra.
