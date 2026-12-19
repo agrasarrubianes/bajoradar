@@ -78,3 +78,8 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 - Comprobar SIEMPRE la versión a 320x180 (móvil) antes de subir (thumb5.py genera thumb5_movil.png). No mucho texto ni ilustraciones recargadas.
 - YouTube Studio permite probar hasta 3 miniaturas por vídeo (manual del dueño).
 - Cambiar la miniatura de un vídeo ya publicado solo con el visto bueno del dueño (acción de escritura de Windsor youtube_update_video_thumbnail).
+
+## Pipeline "wow" (19-12-2026): escenas data-driven reutilizables
+- Largo: copiar pipeline/ a una carpeta de trabajo; escribir script_X.py (SCENES con id + sents) y scenes_X.py (dict SCENES id->función(c,t,ev,sd,geo=None) y sfx_for); `python3 narrate4p.py script_X 4`; render_wow.py/audio_wow.py (cambiar el import de scenes); subs4.write_ass(path,f0) para cada mitad; `render_wow.py chunk f0 f1 out ass` en 2 procesos; concat + mux crf 24. Miniatura: thumb_wow.py (sujeto grande + 2 líneas + insignia).
+- Shorts: pipeline/short/scenes_ss.py con variable de entorno SHORT=A|B|C (3 Shorts distintos), script_sA/B/C.py, render_ss.py, audio_ss.py, subs_ss.py; narrar con `narrate4p.py script_sX s 0.1 0.6` en carpeta propia por Short (comparten nombres de salida).
+- Reloj del contenedor: `date` avanza más despacio de lo previsto; mira siempre `date` antes de programar. El primer Short del día (18:00) no puede llevar el enlace del largo (aún no existe): se añade con send_later a las 20:15.
