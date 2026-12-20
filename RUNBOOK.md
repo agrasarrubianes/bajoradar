@@ -83,3 +83,9 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 - Largo: copiar pipeline/ a una carpeta de trabajo; escribir script_X.py (SCENES con id + sents) y scenes_X.py (dict SCENES id->función(c,t,ev,sd,geo=None) y sfx_for); `python3 narrate4p.py script_X 4`; render_wow.py/audio_wow.py (cambiar el import de scenes); subs4.write_ass(path,f0) para cada mitad; `render_wow.py chunk f0 f1 out ass` en 2 procesos; concat + mux crf 24. Miniatura: thumb_wow.py (sujeto grande + 2 líneas + insignia).
 - Shorts: pipeline/short/scenes_ss.py con variable de entorno SHORT=A|B|C (3 Shorts distintos), script_sA/B/C.py, render_ss.py, audio_ss.py, subs_ss.py; narrar con `narrate4p.py script_sX s 0.1 0.6` en carpeta propia por Short (comparten nombres de salida).
 - Reloj del contenedor: `date` avanza más despacio de lo previsto; mira siempre `date` antes de programar. El primer Short del día (18:00) no puede llevar el enlace del largo (aún no existe): se añade con send_later a las 20:15.
+
+## Instrucción del dueño (19-12-2026, tras ver el largo de la señal Wow!): largos de ~10 min
+- A partir de ahora los vídeos largos duran ~10 min (9-11), no 3-4. El dueño valoró mal el largo de 3:44.
+- Consecuencias: elegir temas con material verificable para 10 min (mínimo 5-6 fuentes serias, varios actos: contexto, hechos, versiones/hipótesis, qué se sabe hoy, qué sigue abierto); no rellenar con repeticiones; más escenas distintas (≈25-30 sentencias por acto largo → ~90-110 frases), ritmo visual alto, capítulos en la descripción.
+- Tiempos: narrar ~10 min con Piper tarda ~4-5 min; render 1080p30 de 10 min en 2 procesos ≈ 20-25 min (mejor 3-4 trozos secuenciales/2 en paralelo); mux ≈ 5 min. Empezar el largo a primera hora y programar a las 20:00 con margen.
+- Los Shorts siguen siendo 25-45 s. Si no hay material suficiente para 10 min de calidad, no inflar: avisar al dueño y elegir otro tema.
