@@ -89,3 +89,8 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 - Consecuencias: elegir temas con material verificable para 10 min (mínimo 5-6 fuentes serias, varios actos: contexto, hechos, versiones/hipótesis, qué se sabe hoy, qué sigue abierto); no rellenar con repeticiones; más escenas distintas (≈25-30 sentencias por acto largo → ~90-110 frases), ritmo visual alto, capítulos en la descripción.
 - Tiempos: narrar ~10 min con Piper tarda ~4-5 min; render 1080p30 de 10 min en 2 procesos ≈ 20-25 min (mejor 3-4 trozos secuenciales/2 en paralelo); mux ≈ 5 min. Empezar el largo a primera hora y programar a las 20:00 con margen.
 - Los Shorts siguen siendo 25-45 s. Si no hay material suficiente para 10 min de calidad, no inflar: avisar al dueño y elegir otro tema.
+
+## Notas técnicas 20-12-2026
+- Largo de 10 min: pipeline en pipeline/*_dya.py (script_dya, scenes_dya, render_dya, audio_dya, thumb_dya). Narrar (<1 min), render en 2 mitades (~15-20 min con 2 CPU), concat+mux `-crf 24 -maxrate 3M` (~64 MB para 10 min; GitHub admite <100 MB).
+- Shorts: pipeline/short/scenes_sd.py (SHORTX=dance|dya|hess) + runshort.sh (audio, subs, render, mux). Recomprimir con `-crf 25 -maxrate 3M` antes de subir (crf 20 daba 57 MB).
+- Segundo paso diario: tras las 20:00, updateScheduledPost con firstCommentText (URL del largo) en los Shorts posteriores.
