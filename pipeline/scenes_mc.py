@@ -112,8 +112,9 @@ def route(c, pts, prog, col=AMBER, w=8, dash=True):
 def sc_hook(c, t, ev, sd, geo=None):
     sea(c, t, warm=0.2 * fi(t, E(ev, 1), 2))
     if t < E(ev, 1) - 0.1:
-        n = int(count(t, 0.1, 1.0, 0, 10)); T(c, f"{n}", 560, 330, 420, 900, WHITE, 1.0)
-        slam(c, "PERSONAS", 560, 560, 90, t, 0.9, 900, AMBER)
+        n = int(count(t, 0.1, 1.0, 0, 10))
+        if t < E(ev, 0) + 2.6: T(c, f"{n}", 560, 330, 420, 900, WHITE, 1.0)
+        if t < E(ev, 0) + 2.6: slam(c, "PERSONAS", 560, 560, 90, t, 0.9, 900, AMBER)
         if t > E(ev, 0) + 2.6: veil(c, 0.2); T(c, "0", 560, 330, 420, 900, RED, fi(t, E(ev, 0) + 2.6, 0.2)); slam(c, "A BORDO", 560, 560, 90, t, E(ev, 0) + 2.9, 900, RED)
         ship(c, 1350, 720, 1.1, t, 1.0, 0.9, torn=True)
     else:

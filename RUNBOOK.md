@@ -94,3 +94,9 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 - Largo de 10 min: pipeline en pipeline/*_dya.py (script_dya, scenes_dya, render_dya, audio_dya, thumb_dya). Narrar (<1 min), render en 2 mitades (~15-20 min con 2 CPU), concat+mux `-crf 24 -maxrate 3M` (~64 MB para 10 min; GitHub admite <100 MB).
 - Shorts: pipeline/short/scenes_sd.py (SHORTX=dance|dya|hess) + runshort.sh (audio, subs, render, mux). Recomprimir con `-crf 25 -maxrate 3M` antes de subir (crf 20 daba 57 MB).
 - Segundo paso diario: tras las 20:00, updateScheduledPost con firstCommentText (URL del largo) en los Shorts posteriores.
+
+## Notas técnicas 21-12-2026
+- Largo de 9:25 (Mary Celeste): pipeline/*_mc.py (script_mc, scenes_mc, render_mc, audio_mc, thumb_mc). Flujo: narrate4p (<1 min) -> stills en contact sheet (22 escenas) -> audio -> subs4.write_ass(f0) -> 2 mitades en paralelo (~25 min con 2 CPU, el ffmpeg crf 19 es el cuello) -> concat + mux crf 24 -maxrate 3M (~6 min, 47 MB). Si hay que corregir una escena: renderizar solo 0..K (K = fotograma clave de a.mp4 vía ffprobe) y concatenar h.mp4 + `-ss K/30 -c copy` del resto, sin repetir la mitad.
+- Shorts: pipeline/short/scenes_sm.py (SHORTM=M|N|V) + render_sm/audio_sm + runsm.sh (carpeta por Short en /home/claude/work/sK, copiando todos los .py y enlazando el modelo Piper). Final con crf 25 -maxrate 3M: 2-3 MB.
+- El reloj `date` coincide con el de Metricool (creationDate): sí se puede confiar en él para programar.
+- Metricool: los Shorts y el largo de hoy usan raw.githubusercontent.com/agrasarrubianes/bajoradar/main/videos/<carpeta>/video.mp4 tras git push a main (rama main, no detached).
