@@ -100,3 +100,9 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 - Shorts: pipeline/short/scenes_sm.py (SHORTM=M|N|V) + render_sm/audio_sm + runsm.sh (carpeta por Short en /home/claude/work/sK, copiando todos los .py y enlazando el modelo Piper). Final con crf 25 -maxrate 3M: 2-3 MB.
 - El reloj `date` coincide con el de Metricool (creationDate): sí se puede confiar en él para programar.
 - Metricool: los Shorts y el largo de hoy usan raw.githubusercontent.com/agrasarrubianes/bajoradar/main/videos/<carpeta>/video.mp4 tras git push a main (rama main, no detached).
+
+## Notas técnicas 22-12-2026
+- Largo de 12:00 (Roanoke): pipeline/*_rk.py (script_rk, scenes_rk, render_rk, audio_rk, thumb_rk). Narración Piper <1 min; 2 mitades en paralelo (~20 min con 2 CPU; la mitad con más tarjetas va más lenta), concat+mux crf 24 -maxrate 3M (~10 min, 58 MB; GitHub avisa >50 MB pero admite <100 MB). La URL raw tarda ~1 min en servir un archivo nuevo (404 al principio): comprobar con curl -r 0-99 antes de programar.
+- Shorts: pipeline/short/scenes_sr.py (SHORTR=R|F), runsr.sh K. subs_ss.py corregido: ya no parte líneas >28 caracteres (se cortaba el primer subtítulo).
+- Conflicto de push: otra sesión puede editar LECCIONES.md; hacer git pull --rebase y conservar ambos bloques.
+- Embudo: send_later 20:15 para añadir firstCommentText con el enlace del largo al Short de las 21:30.
