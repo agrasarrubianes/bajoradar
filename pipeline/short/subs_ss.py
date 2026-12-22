@@ -4,6 +4,7 @@ def ts(t): t = max(0, t); return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05
 def chunks(s, mx=26):
     out, cur = [], []
     for w in s.split():
+        if cur and len(" ".join(cur + [w])) > 28: out.append(" ".join(cur)); cur = []
         cur.append(w)
         if len(" ".join(cur)) >= mx or (len(" ".join(cur)) >= 14 and re.search(r"[,.:;?!]$", w)): out.append(" ".join(cur)); cur = []
     if cur: out.append(" ".join(cur))
