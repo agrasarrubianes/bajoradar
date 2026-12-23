@@ -109,3 +109,8 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 
 ## Decisión del dueño (23-12-2026)
 Tras ver que las vistas de los Shorts bajan: mantener 2 o 3 Shorts al día, los que Claude vea convenientes (calidad antes que cantidad). Aplicar el filtro de gancho de LECCIONES (cifra/paradoja + persona o conflicto, comprensible sin conocer el caso) y variar la plantilla visual. Los largos se mantienen según los datos.
+
+## Notas técnicas 23-12-2026
+- Largo de 10:05 (Somerton): pipeline/*_sm2.py (script_sm2, scenes_sm2, render_sm2, audio_sm2, thumb_sm2). Narración Piper <1 min. Las escenas con `sea()` (playa) son ~4× más lentas que las de tarjetas: repartir el render en 3 trozos de duración desigual (p. ej. 0-4540, 4540-9083, 9083-fin) en vez de 2 mitades, y no lanzar los Shorts a la vez (con 4 procesos la carga llega a 12).
+- Shorts: pipeline/short/scenes_so.py (SHORTO=O|S) + runso.sh K (carpeta /home/claude/work/sK con todos los .py y el modelo Piper enlazado). Cada Short tarda <5 min.
+- Embudo: send_later 20:15 para añadir firstCommentText al Short de las 21:30 (post uuid anotado en la tarea).
