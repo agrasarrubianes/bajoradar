@@ -106,3 +106,6 @@ Reglas sacadas de estudios (vidIQ jul-2026, 500 miniaturas "breakout"; Eden, 507
 - Shorts: pipeline/short/scenes_sr.py (SHORTR=R|F), runsr.sh K. subs_ss.py corregido: ya no parte líneas >28 caracteres (se cortaba el primer subtítulo).
 - Conflicto de push: otra sesión puede editar LECCIONES.md; hacer git pull --rebase y conservar ambos bloques.
 - Embudo: send_later 20:15 para añadir firstCommentText con el enlace del largo al Short de las 21:30.
+
+## Decisión del dueño (23-12-2026)
+Tras ver que las vistas de los Shorts bajan: mantener 2 o 3 Shorts al día, los que Claude vea convenientes (calidad antes que cantidad). Aplicar el filtro de gancho de LECCIONES (cifra/paradoja + persona o conflicto, comprensible sin conocer el caso) y variar la plantilla visual. Los largos se mantienen según los datos.
